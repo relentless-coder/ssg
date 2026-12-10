@@ -10,7 +10,7 @@ Currently, i'm exploring systems programming. I've two ongoing projects
 
 [maro_malloc](https://github.com/relentless-coder/maro_malloc): A memory allocator written in C. Runs first fit algorithm against a sorted list to find free memory to allocate. Adjacent nodes in the free list are coalesced to reduce fragmentation.
 
-[network-dalaal](https://github.com/relentless-coder/network-dalaal): I had a simple idea of building a reverse-proxy/load-balancer. By far the most tedious project i've ever worked on. 
+[network-dalaal](https://github.com/relentless-coder/network-dalaal): I had a simple idea of building a reverse-proxy/load-balancer. By far the most tedious project i've ever worked on. **Update:** I got frustrated with having to walk the pointers in a buffer to mark request/response start/end, so I've decided to build this in zig. The syntax is closer to C, but with added practicality. I've archived the C repo, here's the zig repo [network_dalaal](https://github.com/relentless-coder/network_dalaal)
 
 Grab my [resume](/files/resume.pdf) here.
 
