@@ -6,4 +6,4 @@ About 9-10 years ago, after dropping out of college, in search of finding a care
 
 Anyway, you can go through the articles below
 
-[Starting my reverse proxy project in zig](/2026-12-10_starting_with_zig)
+[Starting my reverse proxy project in zig](/computer_science/2026-12-10_starting_with_zig)
